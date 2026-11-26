@@ -12,7 +12,7 @@ class _PromoItem {
 
 /// TUGA XXTURNER promotional banner at the top of the desktop home page.
 /// Shows an IPTV-themed photo background, rotates through the messages,
-/// and opens the TUGA Telegram channel on tap.
+/// and opens the TUGA site on tap.
 class TugaPromoBanner extends StatefulWidget {
   final bool english;
   const TugaPromoBanner({Key? key, this.english = false}) : super(key: key);
@@ -22,47 +22,55 @@ class TugaPromoBanner extends StatefulWidget {
 }
 
 class _TugaPromoBannerState extends State<TugaPromoBanner> {
-  static const _url = 'https://t.me/streamingtv2020';
+  static const _url = 'https://tugatv.space';
   static const _gold = Color(0xFFD4AF37);
   static const _messages = <_PromoItem>[
-    _PromoItem(Icons.live_tv_rounded, 'Fonte Local de Canais Portugueses'),
-    _PromoItem(Icons.movie_rounded, 'Fonte de VOD Portugueses'),
-    _PromoItem(Icons.shield_rounded, 'DRM'),
-    _PromoItem(Icons.sync_rounded,
-        'Sincronizador de Conteúdo Automático — Xtream Masters · XUI One · XUI 1.8 · Midnight Streamer'),
+    _PromoItem(Icons.live_tv_rounded,
+        'Teste de 24 Horas Grátis — Sem Cartão, Sem Compromisso'),
     _PromoItem(Icons.star_rounded,
-        'Pack 500 Canais Adultos — 50€ Mensal · Pode Colocar Tudo em Live'),
+        'Promoção: 12 Meses PT por 35€ — Planos desde 8€'),
+    _PromoItem(Icons.sports_soccer_rounded,
+        'Futebol ao Vivo, Filmes e Séries em Qualquer Ecrã'),
+    _PromoItem(Icons.shield_rounded,
+        'Ativação em Minutos · Suporte 24 Horas · Sem Fidelização'),
+    _PromoItem(Icons.public_rounded,
+        'Plano ALL — Tudo Incluído: Canais Internacionais e Desporto'),
+    _PromoItem(Icons.sync_rounded,
+        'Renova Online em Minutos — Sem Falar com Ninguém'),
     _PromoItem(Icons.storage_rounded,
-        'Venda de Servidores Offshore — 5GB 350€ · 10GB 450€'),
-    _PromoItem(Icons.tv_rounded, 'Aplicação Smart TV Samsung & LG — 150€ cada DNS'),
-    _PromoItem(Icons.repeat_rounded, 'Restream — 2€ abaixo de 2 CNX · 1,50€ acima'),
-    _PromoItem(Icons.public_rounded, 'Canais Locais Espanha — 4€ · mínimo 100 CNX'),
-    _PromoItem(Icons.sports_soccer_rounded, 'DRM Portugal Vodafone — Full Sports HD/FHD'),
-    _PromoItem(Icons.language_rounded, 'Canais Internacionais'),
+        'Revenda Mensal desde 50€/mês — Até 25 Contas'),
+    _PromoItem(Icons.repeat_rounded, 'Revenda a Créditos desde 1€ por Crédito'),
+    _PromoItem(Icons.language_rounded,
+        'Restream — 50 Conexões 100€ · 100 por 175€ · 200 por 300€'),
+    _PromoItem(Icons.movie_rounded, 'Conexões VOD — 1€ por Conexão · Mínimo 100'),
     _PromoItem(Icons.code_rounded,
-        'Criamos Aplicações ao Teu Gosto, do Zero! Preço a Combinar'),
-    _PromoItem(Icons.lock_rounded,
-        'Apenas Alugamos DRM — Não Vendemos Scripts nem Keys'),
+        'TugaBot — O Teu WhatsApp a Responder Sozinho · desde 10€/mês'),
+    _PromoItem(Icons.star_rounded, 'Indica e Ganha — Tempo Extra por Cada Amigo'),
   ];
+  // v5: both banners are Portuguese only — the bottom banner shows the
+  // same site messages as the top one.
   static const _messagesEn = <_PromoItem>[
-    _PromoItem(Icons.live_tv_rounded, 'Local Source of Portuguese Channels'),
-    _PromoItem(Icons.movie_rounded, 'Portuguese VOD Source'),
-    _PromoItem(Icons.shield_rounded, 'DRM'),
-    _PromoItem(Icons.sync_rounded,
-        'Automatic Content Synchronizer — Xtream Masters · XUI One · XUI 1.8 · Midnight Streamer'),
+    _PromoItem(Icons.live_tv_rounded,
+        'Teste de 24 Horas Grátis — Sem Cartão, Sem Compromisso'),
     _PromoItem(Icons.star_rounded,
-        '500 Adult Channels Pack — €50/month · Everything Can Go Live'),
+        'Promoção: 12 Meses PT por 35€ — Planos desde 8€'),
+    _PromoItem(Icons.sports_soccer_rounded,
+        'Futebol ao Vivo, Filmes e Séries em Qualquer Ecrã'),
+    _PromoItem(Icons.shield_rounded,
+        'Ativação em Minutos · Suporte 24 Horas · Sem Fidelização'),
+    _PromoItem(Icons.public_rounded,
+        'Plano ALL — Tudo Incluído: Canais Internacionais e Desporto'),
+    _PromoItem(Icons.sync_rounded,
+        'Renova Online em Minutos — Sem Falar com Ninguém'),
     _PromoItem(Icons.storage_rounded,
-        'Offshore Servers for Sale — 5GB €350 · 10GB €450'),
-    _PromoItem(Icons.tv_rounded, 'Smart TV App Samsung & LG — €150 per DNS'),
-    _PromoItem(Icons.repeat_rounded, 'Restream — €2 under 2 CNX · €1.50 above'),
-    _PromoItem(Icons.public_rounded, 'Spain Local Channels — €4 · min. 100 CNX'),
-    _PromoItem(Icons.sports_soccer_rounded, 'DRM Portugal Vodafone — Full Sports HD/FHD'),
-    _PromoItem(Icons.language_rounded, 'International Channels'),
+        'Revenda Mensal desde 50€/mês — Até 25 Contas'),
+    _PromoItem(Icons.repeat_rounded, 'Revenda a Créditos desde 1€ por Crédito'),
+    _PromoItem(Icons.language_rounded,
+        'Restream — 50 Conexões 100€ · 100 por 175€ · 200 por 300€'),
+    _PromoItem(Icons.movie_rounded, 'Conexões VOD — 1€ por Conexão · Mínimo 100'),
     _PromoItem(Icons.code_rounded,
-        'We Build Custom Apps From Scratch! Price on Request'),
-    _PromoItem(Icons.lock_rounded,
-        "DRM Rental Only — We Don't Sell Scripts or Keys"),
+        'TugaBot — O Teu WhatsApp a Responder Sozinho · desde 10€/mês'),
+    _PromoItem(Icons.star_rounded, 'Indica e Ganha — Tempo Extra por Cada Amigo'),
   ];
 
   int _index = 0;
@@ -200,11 +208,11 @@ class _TugaPromoBannerState extends State<TugaPromoBanner> {
                       child: const Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          Icon(Icons.send_rounded,
+                          Icon(Icons.public_rounded,
                               color: Colors.white, size: 16),
                           SizedBox(width: 7),
                           Text(
-                            'Telegram',
+                            'tugatv.space',
                             style: TextStyle(
                               color: Colors.white,
                               fontSize: 14,
