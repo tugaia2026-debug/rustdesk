@@ -8,6 +8,7 @@ import '../../common/widgets/chat_page.dart';
 import '../../models/platform_model.dart';
 import '../../models/state_model.dart';
 import 'connection_page.dart';
+import '../../desktop/widgets/tuga_promo_banner.dart';
 
 abstract class PageShape extends Widget {
   final String title = "";
@@ -102,7 +103,13 @@ class HomePageState extends State<HomePage> {
               }
             }),
           ),
-          body: _pages.elementAt(_selectedIndex),
+          body: Column(
+            children: [
+              const TugaPromoBanner(),
+              Expanded(child: _pages.elementAt(_selectedIndex)),
+              const TugaPromoBanner(english: true),
+            ],
+          ),
         ));
   }
 
