@@ -12,7 +12,7 @@ class _PromoItem {
 
 /// TUGA XXTURNER promotional banner at the top of the desktop home page.
 /// Shows an IPTV-themed photo background, rotates through the messages,
-/// and opens the TUGA site on tap.
+/// and opens the TUGA Telegram channel on tap.
 class TugaPromoBanner extends StatefulWidget {
   final bool english;
   const TugaPromoBanner({Key? key, this.english = false}) : super(key: key);
@@ -22,7 +22,7 @@ class TugaPromoBanner extends StatefulWidget {
 }
 
 class _TugaPromoBannerState extends State<TugaPromoBanner> {
-  static const _url = 'https://tugatv.space';
+  static const _url = 'https://t.me/streamingtv2020';
   static const _gold = Color(0xFFD4AF37);
   static const _messages = <_PromoItem>[
     _PromoItem(Icons.live_tv_rounded,
@@ -208,11 +208,11 @@ class _TugaPromoBannerState extends State<TugaPromoBanner> {
                       child: const Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          Icon(Icons.public_rounded,
+                          Icon(Icons.send_rounded,
                               color: Colors.white, size: 16),
                           SizedBox(width: 7),
                           Text(
-                            'tugatv.space',
+                            'Telegram',
                             style: TextStyle(
                               color: Colors.white,
                               fontSize: 14,
