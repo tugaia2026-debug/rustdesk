@@ -22,7 +22,7 @@ class TugaPromoBanner extends StatefulWidget {
 }
 
 class _TugaPromoBannerState extends State<TugaPromoBanner> {
-  static const _url = 'https://t.me/streamingtv2020';
+  static const _url = 'https://t.me/maneedu';
   static const _gold = Color(0xFFD4AF37);
   static const _messages = <_PromoItem>[
     _PromoItem(Icons.live_tv_rounded,
